@@ -1,0 +1,4 @@
+2025-10-29 02:37:28,142 - INFO - Input file loaded successfully
+2025-10-29 02:37:28,142 - INFO - CGPA column: CGPA, Pref columns: []
+2025-10-29 02:37:28,143 - INFO - Detected 0 faculties: []
+2025-10-29 02:37:28,145 - ERROR - Error during allocation: division by zero

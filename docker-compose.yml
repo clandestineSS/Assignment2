@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  btp_allocation_app:
+    build: .
+    container_name: btp_allocation_container
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+    command: streamlit run app.py --server.port=8501 --server.address=0.0.0.0

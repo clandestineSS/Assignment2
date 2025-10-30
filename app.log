@@ -1,0 +1,8 @@
+2025-10-29 02:27:41,661 - INFO - Input file loaded successfully.
+2025-10-29 02:27:41,661 - INFO - Faculty columns identified: ['ABM', 'AE', 'AM', 'AR', 'CA', 'JC', 'JM', 'MA', 'RH', 'RM', 'RM2', 'RS', 'SK', 'SKD', 'SKM', 'SM', 'SS', 'ST']
+2025-10-29 02:27:41,663 - INFO - Preference ranks found: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+2025-10-29 02:27:41,696 - INFO - Faculty preference count file saved as fac_preference_count.csv
+2025-10-29 20:28:19,601 - ERROR - Streamlit App Error: 'NoneType' object has no attribute 'head'
+2025-10-29 20:42:58,712 - ERROR - File upload error: There are multiple `button` elements with the same auto-generated ID. When this element is created, it is assigned an internal ID based on the element type and provided parameters. Multiple elements with the same type and parameters will cause this error.
+
+To fix this error, please pass a unique `key` argument to the `button` element.
